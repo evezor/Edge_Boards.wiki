@@ -1,0 +1,33 @@
+Currently ordered by ... Conceptual hierarchy - High level stuff a the top, lower at the bottom.  We may or may not want to alphabetize later.   
+
+"foo" is my placeholder for "I have no idea what word we should use here, but here it is in a sentence." 
+
+Terms:
+
+﻿system/collective/something: a bunch of boards and configured,  hooked up and working.  The goal of all this.
+
+Map: the configuration data that maps foo to function calls on some board. (Previously called the dictionary.)
+
+foo: the butterfly that causes butterfly messages to be sent. (either over the bus or locally).  event?  trigger? self fulfillment.
+
+butterfly messages: the point of all this.  What the IDE defines, not the heart beat and map deployment.
+
+Board guid: unique id across all boards
+Board part number: Same value for all of the boards that are the same electronics.  There should be about 150 of these.  Short and human readable, like Switch, Actuator, Temperature, Weather (collection of sensors on one board), Smoke Alarm (sensor and beeper), Beeper, 
+Board ID: number assigned to a guid for canbus protocol communication. 
+Board name: unique across the system.  Human puts it into the IDE/json to reference a specific board in the collective. 
+
+Commission: the process of associating individual boards to their names defined in the map.  Some sort of process where a human tells the system what board is what.  “press the button on ”  
+
+manifest: info about the board.  What it is. Maybe just a part number, maybe also a description, version, manufacture.  It is used to help build the map by providing an inventory list to the IDE, and later to provision. 
+
+Design time: what we are doing now. (unless we want to use this for IDE time.)
+IDE time: when a human is using the IDE to craft the configuration. (or a text editor to type up config files)
+Inventory time: defining the set of boards that will make up a system.
+Commissioning or Commission time: when a human is helping the system figure out what is what
+Boot time: When a board is turned on or reset, the process until it functional.
+Run time: once it is functional.
+
+Iris? messenger?: the code that sends messages when something happens, or receives a message and makes something happen.  Iris uses the Map to know what to do when butterflies flap.
+
+Driver: the code that interfaces Iris with the hardware specific to that board.

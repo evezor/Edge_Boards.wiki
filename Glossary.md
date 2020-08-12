@@ -6,6 +6,27 @@ Terms:
 
 Scheduler: Something in Andrew's head.   It might be good to know what he is thinking when this word comes out.
 
+Pinks: how you know who owns a car.
+
+Broadcast Agent: they guy you pay if you want your song played on the radio.
+
+Transcript: all the stuff we say in a meeting.
+
+Board Guide: The sales rep that walks a new customer though the maze, trying not to fall asleep.
+
+Subscription list: Something that is made from line noise and maybe sent to subversive Edges planing a coup. 
+
+Parameters Table: Secret code for Deceleration of Independence. 
+
+Device Config: The config for a Device.
+
+Device: De thing that holds de board so you can solder de components to it.
+
+Listener config: Tacos.
+
+
+
+
 ﻿system/collective/something: a bunch of boards and configured,  hooked up and working.  The goal of all this.
 
 Map: the configuration data that maps foo to function calls on some board. (Previously called the dictionary.)
@@ -25,8 +46,10 @@ Board name: unique across the system.  Human puts it into the IDE/json to refere
 
 Commission: the process of associating individual boards to their names defined in the map.  Some sort of process where a human tells the system what board is what.  “press the button on ”  
 
-
 Manifest: info about the board.  What it is. Maybe just a part number, maybe also a description, version, manufacture.  It is used to help build the map by providing an inventory list to the IDE, and later to provision. 
+
+Manifest: or maybe it is the current contents of the bus.  not sure how the bus has contents, maybe I don't know what contents or bus means. 
+
 
 Design time: what we are doing now. (unless we want to use this for IDE time.)
 IDE time: when a human is using the IDE to craft the configuration. (or a text editor to type up config files)

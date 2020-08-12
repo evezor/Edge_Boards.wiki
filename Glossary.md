@@ -12,7 +12,7 @@ foo: the butterfly that causes butterfly messages to be sent. (either over the b
 
 butterfly message: the point of all this.  What the IDE defines, not the heart beat and map deployment.
 
-Event: What causes messages to be sent.  example: state change of a switch,  some analogish value crosses a threshold, a timer sends a value every second.   the driver has code to watch for these changes.  Iris flips between this code and watching for messages.
+Event or trigger?: What causes messages to be sent.  example: state change of a switch,  some analogish value crosses a threshold, a timer sends a value every second.   the driver has code to watch for these changes.  Iris flips between this code and watching for messages.
 
 Action: an Edge does something.  high level: a driver function is called.  lower level: a pin goes high, a relay fires, a motor controller controls a motor, an LED lights, a speaker beeps. 
 

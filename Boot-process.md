@@ -6,7 +6,7 @@ Goals:
 * Keep boot code simple if Iris can handle it (example: map update)
 * Zorg only sends Edge what is needed. 
 
-Boot sequence: (I expect to print('State 1,2,3...') as each state is entered.)
+Boot sequence: (I expect to print('State 1,2,3...') or light up some LEDs as each state is entered, so we can see where it got stuck.)
 
 * State 0: 
   * Micro python 
@@ -21,7 +21,7 @@ Boot sequence: (I expect to print('State 1,2,3...') as each state is entered.)
 * State 3:
   * Message from Zorg: You are number 6.
   * Store 6 
-  * Tell Zorg: I am Groot.  (Part number not board name)
+  * Tell Zorg: I am Groot.  (Part number, not board name)
 * State 4:
   * Create empty map
   * Load and initialize driver.

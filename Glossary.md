@@ -31,3 +31,11 @@ Run time: once it is functional.
 Iris? messenger?: the code that sends messages when something happens, or receives a message and makes something happen.  Iris uses the Map to know what to do when butterflies flap.
 
 Driver: the code that interfaces Iris with the hardware specific to that board.
+
+Zorg: the bus controller and bridge.
+
+bus controller: the 1 device/process that assign ID's to leafs, push out the map.    shut down if missing heartbeats.
+
+Bridge: the non CANbus part of the Zorg that provides an inventory of edges and gets the MAP. maybe can pass CANbus commands to/from the bus.
+
+Edge: the boards other than the bus controller.  

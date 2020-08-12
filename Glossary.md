@@ -10,7 +10,11 @@ Map: the configuration data that maps foo to function calls on some board. (Prev
 
 foo: the butterfly that causes butterfly messages to be sent. (either over the bus or locally).  event?  trigger? self fulfillment.
 
-butterfly messages: the point of all this.  What the IDE defines, not the heart beat and map deployment.
+butterfly message: the point of all this.  What the IDE defines, not the heart beat and map deployment.
+
+Event: What causes messages to be sent.  example: state change of a switch,  some analogish value crosses a threshold, a timer sends a value every second.   the driver has code to watch for these changes.  Iris flips between this code and watching for messages.
+
+Action: an Edge does something.  high level: a driver function is called.  lower level: a pin goes high, a relay fires, a motor controller controls a motor, an LED lights, a speaker beeps. 
 
 Board guid: unique id across all boards
 Board part number: Same value for all of the boards that are the same electronics.  There should be about 150 of these.  Short and human readable, like Switch, Actuator, Temperature, Weather (collection of sensors on one board), Smoke Alarm (sensor and beeper), Beeper, 
@@ -39,3 +43,4 @@ bus controller: the 1 device/process that assign ID's to leafs, push out the map
 Bridge: the non CANbus part of the Zorg that provides an inventory of edges and gets the MAP. maybe can pass CANbus commands to/from the bus.
 
 Edge: the boards other than the bus controller.  
+

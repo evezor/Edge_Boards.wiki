@@ -3,9 +3,10 @@ Boot time ends when Run time begins.
 Goals:
 * Don't solve problems we don't have (speed, collisions, failed transmissions) 
 * Keep Edge code simple in favour of complex Zorg code.
-* Keep boot code simple if Run time can handle it (example: map update)
+* Keep boot code simple if Iris can handle it (example: map update)
 * Zorg only sends Edge what is needed. 
 
+Boot sequence: (I expect to print('State 1,2,3...') as each state is entered.)
 
 * State 0: 
   * Micro python 
@@ -13,7 +14,7 @@ Goals:
 * State 1: 
   * Hello Zorg, I am here.
   * Wait for Zorg.
-* Sate 2:
+* State 2:
   * Message from zorg: Who are you?
   * Reply: I am ff-00-00-ff
   * Wait for Zorg.

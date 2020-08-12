@@ -4,6 +4,8 @@ Currently ordered by ... Conceptual hierarchy - High level stuff a the top, lowe
 
 Terms:
 
+Scheduler: Something in Andrew's head.   It might be good to know what he is thinking when this word comes out.
+
 ﻿system/collective/something: a bunch of boards and configured,  hooked up and working.  The goal of all this.
 
 Map: the configuration data that maps foo to function calls on some board. (Previously called the dictionary.)

@@ -23,7 +23,8 @@ Board name: unique across the system.  Human puts it into the IDE/json to refere
 
 Commission: the process of associating individual boards to their names defined in the map.  Some sort of process where a human tells the system what board is what.  “press the button on ”  
 
-manifest: info about the board.  What it is. Maybe just a part number, maybe also a description, version, manufacture.  It is used to help build the map by providing an inventory list to the IDE, and later to provision. 
+
+Manifest: info about the board.  What it is. Maybe just a part number, maybe also a description, version, manufacture.  It is used to help build the map by providing an inventory list to the IDE, and later to provision. 
 
 Design time: what we are doing now. (unless we want to use this for IDE time.)
 IDE time: when a human is using the IDE to craft the configuration. (or a text editor to type up config files)
@@ -32,9 +33,13 @@ Commissioning or Commission time: when a human is helping the system figure out 
 Boot time: When a board is turned on or reset, the process until it functional.
 Run time: once it is functional.
 
-Iris? messenger?: the code that sends messages when something happens, or receives a message and makes something happen.  Iris uses the Map to know what to do when butterflies flap.
+Iris
+;  the code that sends messages when something happens, or receives a message and makes something happen.  Iris uses the Map to know what to do when butterflies flap.
 
-Driver: the code that interfaces Iris with the hardware specific to that board.
+Inner Edge: the parts of an Edge board that is the same for all Edge boards.
+Outer Edge: the parts of an Edge board that give them purpose. 
+
+Driver: the code that interfaces Iris with the Outer Edge hardware specific to that board. (the CANbus driver is not part of the driver.)
 
 Zorg: the bus controller and bridge.
 

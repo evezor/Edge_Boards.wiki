@@ -1,22 +1,10 @@
 Currently ordered by ... Conceptual hierarchy - High level stuff a the top, lower at the bottom.  We may or may not want to alphabetize later.   
 
-"foo" is my placeholder for "I have no idea what word we should use here, but here it is in a sentence." 
-
 Terms:
 
-Scheduler: Something in Andrew's head.   It might be good to know what he is thinking when this word comes out.
+Subscription list: list of messages a leaf is listening for, an the function to call when the message comes in.
 
-Pinks: how you know who owns a car.
-
-Broadcast Agent: they guy you pay if you want your song played on the radio.
-
-Transcript: all the stuff we say in a meeting.
-
-Board Guide: The sales rep that walks a new customer though the maze, trying not to fall asleep.
-
-Subscription list: Something that is made from line noise and maybe sent to subversive Edges planing a coup. 
-
-Parameters Table: Secret code for Deceleration of Independence. 
+Parameters Table:  
 
 Device Config: The config for a Device.
 

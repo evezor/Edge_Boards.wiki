@@ -19,8 +19,8 @@ Boot sequence: (I expect to print('State 1,2,3...') or light up some LEDs as eac
   * Reply: I am ff-00-00-ff
   * Wait for Zorg.
 * State 3:
-  * Message from Zorg: You are number 6.
-  * Store 6 
+  * Message from Zorg: ff-00-00-ff is number 6.
+  * if I am ff-00-00-ff store 6 else loop 
   * Tell Zorg: I am Groot.  (Part number, not board name)
 * State 4:
   * Create empty map

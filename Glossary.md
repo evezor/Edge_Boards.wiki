@@ -4,20 +4,17 @@ Terms:
 
 Subscription list: list of messages a leaf is listening for, an the function to call when the message comes in.
 
-Parameters Table:  
+Parameters Table:  key:values that sit in memory that 'everything' has access to.  everything is the driver and other nodes on the bus via Iris. 
 
-Device Config: The config for a Device.
+Device Config: The config for a Device.  wat?  I think this is part of the Parameters Table?
 
-Device: De thing that holds de board so you can solder de components to it.
+Listener config: Tacos.  I forget.  this might mean something.
 
-Listener config: Tacos.
+﻿system/collective/something: a bunch of boards and configured,  hooked up and working.  The goal of all this.  I think we decided on system.
 
+Map: the configuration data that maps Function calls on one board to function calls on some board.   Each Edge gets what is relevant to it.
 
-
-
-﻿system/collective/something: a bunch of boards and configured,  hooked up and working.  The goal of all this.
-
-Map: the configuration data that maps foo to function calls on some board. (Previously called the dictionary.)
+Event Detector: the driver function that monitors hardware and decides if something happened.  switch changed state, analog value crossed a threshold (likely stored in the Parameters Table)
 
 foo: the butterfly that causes butterfly messages to be sent. (either over the bus or locally).  event?  trigger? self fulfillment.
 

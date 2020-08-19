@@ -2,60 +2,53 @@ Currently ordered by ... Conceptual hierarchy - High level stuff a the top, lowe
 
 Terms:
 
+Edge board: the boards other than the bus controller.  
+
+Inner Edge: the parts of an Edge board that is the same for all Edge boards.  everything on the xyz board: mpu, canbus, 2 status leds.
+Outer Edge: the parts of an Edge board that connect to the real world.
+
 Subscription list: list of messages a leaf is listening for, an the function to call when the message comes in.
 
 Parameters Table:  key:values that sit in memory that 'everything' has access to.  everything is the driver and other nodes on the bus via Iris. 
 
-Device Config: The config for a Device.  wat?  I think this is part of the Parameters Table?
+Device Config: The config for a Device.  wat?  I think this is part of the Parameters Table?  does this part need a name?
 
 Listener config: Tacos.  I forget.  this might mean something.
 
-﻿system/collective/something: a bunch of boards and configured,  hooked up and working.  The goal of all this.  I think we decided on system.
+﻿System: a bunch of boards and configured,  hooked up and working.  
 
-Map: the configuration data that maps Function calls on one board to function calls on some board.   Each Edge gets what is relevant to it.
-
-Event Detector: the driver function that monitors hardware and decides if something happened.  switch changed state, analog value crossed a threshold (likely stored in the Parameters Table)
-
-foo: the butterfly that causes butterfly messages to be sent. (either over the bus or locally).  event?  trigger? self fulfillment.
-
-butterfly message: the point of all this.  What the IDE defines, not the heart beat and map deployment.
-
-Event or trigger?: What causes messages to be sent.  example: state change of a switch,  some analogish value crosses a threshold, a timer sends a value every second.   the driver has code to watch for these changes.  Iris flips between this code and watching for messages.
+Event Detector: the driver function that monitors hardware and decides if something happened.  switch changed state, analog value crossed a threshold (likely stored in the Parameters Table.)  a timer times out.   the driver has code to watch for these changes.  Iris flips between this code and watching for messages.
 
 Action: an Edge does something.  high level: a driver function is called.  lower level: a pin goes high, a relay fires, a motor controller controls a motor, an LED lights, a speaker beeps. 
 
-Board guid: unique id across all boards
-Board part number: Same value for all of the boards that are the same electronics.  There should be about 150 of these.  Short and human readable, like Switch, Actuator, Temperature, Weather (collection of sensors on one board), Smoke Alarm (sensor and beeper), Beeper, 
-Board ID: number assigned to a guid for canbus protocol communication. 
-Board name: unique across the system.  Human puts it into the IDE/json to reference a specific board in the collective. 
+Map: The pairings of Event Detectors to Actions.   Each Edge gets what is relevant to it.
 
-Commission: the process of associating individual boards to their names defined in the map.  Some sort of process where a human tells the system what board is what.  “press the button on ”  
+Board references:
+Guid: unique id across all boards
+Model number: Same value for all of the boards that are the same electronics.  There should be about 150 of these.  Short and human readable, like Switch, Actuator, Temperature, Weather (collection of sensors on one board), Smoke Alarm (sensor and beeper), Beeper, 
+CanID: number assigned to a guid for canbus protocol communication. 
+Name: unique across the system.  Human puts it into the IDE/json to reference a specific board in the collective. 
 
-Manifest: info about the board.  What it is. Maybe just a part number, maybe also a description, version, manufacture.  It is used to help build the map by providing an inventory list to the IDE, and later to provision. 
+Commission: the process of associating individual boards to their names defined in the map.  Some sort of process where a human tells the system what board is what.  cutting and pasting guids maybe later use the LEDs and the GUI.  
 
-Manifest: or maybe it is the current contents of the bus.  not sure how the bus has contents, maybe I don't know what contents or bus means. 
+Manifest: info about the board.  What it is. Maybe just a Model number, maybe also a description, version, manufacture.  It is used to help build the map by providing an inventory list to the IDE, and later to provision.  Lives on the Inner Edge, Identifies the Outer Edge.  List of functions Iris could call to detect Events.
 
-
+When various parts of the system are built:
 Design time: what we are doing now. (unless we want to use this for IDE time.)
 IDE time: when a human is using the IDE to craft the configuration. (or a text editor to type up config files)
-Inventory time: defining the set of boards that will make up a system.
-Commissioning or Commission time: when a human is helping the system figure out what is what
+Inventory time: defining the set of guids/models that will make up a system.
+Commissioning or Commission time: when a human is helping the system figure out what is what (matching inventory to the Map items)
 Boot time: When a board is turned on or reset, the process until it functional.
 Run time: once it is functional.
 
-Iris
-;  the code that sends messages when something happens, or receives a message and makes something happen.  Iris uses the Map to know what to do when butterflies flap.
-
-Inner Edge: the parts of an Edge board that is the same for all Edge boards.
-Outer Edge: the parts of an Edge board that give them purpose. 
+Iris:  the code that runs once the Edge is booted.  It sends messages when Events happen, receives a message to make something happen.  Iris uses the board's part of the Map to know what to do.
 
 Driver: the code that interfaces Iris with the Outer Edge hardware specific to that board. (the CANbus driver is not part of the driver.)
 
-Zorg: the bus controller and bridge.
+Zorg: the bus controller (and bridge?)
 
-bus controller: the 1 device/process that assign ID's to leafs, push out the map.    shut down if missing heartbeats.
+Bus controller: the 1 device/process that assign ID's to leafs, distributes the map.    calls shut down if missing critical heartbeats.
 
 Bridge: the non CANbus part of the Zorg that provides an inventory of edges and gets the MAP. maybe can pass CANbus commands to/from the bus.
 
-Edge: the boards other than the bus controller.  
 

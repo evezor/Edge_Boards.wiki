@@ -7,7 +7,7 @@ Edge board: the boards other than the bus controller.
 * Inner Edge: the parts of an Edge board that is the same for all Edge boards.  everything on the xyz board: mpu, canbus, 2 status leds.
 * Outer Edge: the parts of an Edge board that connect to the real world.
 
-Subscription list: list of messages a leaf is listening for, an the function to call when the message comes in.
+Subscription list: list of messages an Edge is listening for, and the function to call when the message comes in.
 
 Parameters Table:  key:values that sit in memory that 'everything' has access to.  everything is the driver and other nodes on the bus via Iris. 
 

@@ -51,4 +51,14 @@ Bus controller: the 1 device/process that assign ID's to leafs, distributes the 
 
 Bridge: the non CANbus part of the Zorg that provides an inventory of edges and gets the MAP. maybe can pass CANbus commands to/from the bus.
 
+New:
+
+found in  https://github.com/evezor/Edge_Boards/blob/master/EdgeBusDriver/main.py
+
+Slave devices: #I'm hoping we can package bus driver functions neatly enough we can run it on slave devices
+# For instance the hospital bed, during programming there's some other device that is driver and then tells the button board that it will take duties after initialization, then device[hospital bed] runs headless as there's no outside interactions needed after.
+
+none: can.setfilter(0, CAN.MASK16, 0, (0, 1920, 0, 2047)) #Receive all EMCY messages and [none] 
+
+Public Access List: # can.setfilter(1, CANLIST16, 1, (384+thisID, 255, 383, 511)) #This CMD channel and Public Access List
 

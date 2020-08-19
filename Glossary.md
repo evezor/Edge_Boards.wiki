@@ -4,8 +4,8 @@ Terms:
 
 Edge board: the boards other than the bus controller.  
 
-Inner Edge: the parts of an Edge board that is the same for all Edge boards.  everything on the xyz board: mpu, canbus, 2 status leds.
-Outer Edge: the parts of an Edge board that connect to the real world.
+* Inner Edge: the parts of an Edge board that is the same for all Edge boards.  everything on the xyz board: mpu, canbus, 2 status leds.
+* Outer Edge: the parts of an Edge board that connect to the real world.
 
 Subscription list: list of messages a leaf is listening for, an the function to call when the message comes in.
 
@@ -24,22 +24,22 @@ Action: an Edge does something.  high level: a driver function is called.  lower
 Map: The pairings of Event Detectors to Actions.   Each Edge gets what is relevant to it.
 
 Board references:
-Guid: unique id across all boards
-Model number: Same value for all of the boards that are the same electronics.  There should be about 150 of these.  Short and human readable, like Switch, Actuator, Temperature, Weather (collection of sensors on one board), Smoke Alarm (sensor and beeper), Beeper, 
-CanID: number assigned to a guid for canbus protocol communication. 
-Name: unique across the system.  Human puts it into the IDE/json to reference a specific board in the collective. 
+* Guid: unique id across all boards
+* Model number: Same value for all of the boards that are the same electronics.  There should be about 150 of these.  Short and human  readable, like Switch, Actuator, Temperature, Weather (collection of sensors on one board), Smoke Alarm (sensor and beeper), Beeper,  
+* CanID: number assigned to a guid for canbus protocol communication. 
+* Name: unique across the system.  Human puts it into the IDE/json to reference a specific board in the collective.  
 
 Commission: the process of associating individual boards to their names defined in the map.  Some sort of process where a human tells the system what board is what.  cutting and pasting guids maybe later use the LEDs and the GUI.  
 
 Manifest: info about the board.  What it is. Maybe just a Model number, maybe also a description, version, manufacture.  It is used to help build the map by providing an inventory list to the IDE, and later to provision.  Lives on the Inner Edge, Identifies the Outer Edge.  List of functions Iris could call to detect Events.
 
 When various parts of the system are built:
-Design time: what we are doing now. (unless we want to use this for IDE time.)
-IDE time: when a human is using the IDE to craft the configuration. (or a text editor to type up config files)
-Inventory time: defining the set of guids/models that will make up a system.
-Commissioning or Commission time: when a human is helping the system figure out what is what (matching inventory to the Map items)
-Boot time: When a board is turned on or reset, the process until it functional.
-Run time: once it is functional.
+* Design time: what we are doing now. (unless we want to use this for IDE time.)
+* IDE time: when a human is using the IDE to craft the configuration. (or a text editor to type up config files)
+* Inventory time: defining the set of guids/models that will make up a system.
+* Commissioning or Commission time: when a human is helping the system figure out what is what (matching inventory to the Map items)
+* Boot time: When a board is turned on or reset, the process until it functional.
+* Run time: once it is functional.
 
 Iris:  the code that runs once the Edge is booted.  It sends messages when Events happen, receives a message to make something happen.  Iris uses the board's part of the Map to know what to do.
 

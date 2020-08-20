@@ -21,7 +21,7 @@ Boot sequence: (I expect to print('State 1,2,3...') or light up some LEDs as eac
 * State 3:
   * Message from Zorg: ff-00-00-ff is number 6.
   * if I am ff-00-00-ff store 6 else loop 
-  * Tell Zorg: I am Groot.  (Part number, not board name)
+  * Tell Zorg: I am Groot.  (Model number.  Board name will be assigned by Zorg)
 * State 4:
   * Create empty map
   * Load and initialize driver.

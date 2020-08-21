@@ -53,12 +53,19 @@ Bridge: the non CANbus part of the Zorg that provides an inventory of edges and 
 
 New:
 
-found in  https://github.com/evezor/Edge_Boards/blob/master/EdgeBusDriver/main.py
-
-Slave devices: #I'm hoping we can package bus driver functions neatly enough we can run it on slave devices
-# For instance the hospital bed, during programming there's some other device that is driver and then tells the button board that it will take duties after initialization, then device[hospital bed] runs headless as there's no outside interactions needed after.
-
-none: can.setfilter(0, CAN.MASK16, 0, (0, 1920, 0, 2047)) #Receive all EMCY messages and [none] 
-
 Public Access List: # can.setfilter(1, CANLIST16, 1, (384+thisID, 255, 383, 511)) #This CMD channel and Public Access List
 
+more new:
+
+Board states: The good, bad, ugly.
+
+* Junk: there is no fixing this, it is e-waste.
+* Hard Brick: needs additional hardware hooked to pads (like usb via pogo pins.)
+* Soft Brick: needs Reset to Factory Defaults
+* Frozen: not responding to bus reset, needs Hard Reset (reset pin or power cycle)
+* Stuck: Some mystery state where a reset message from the buss will get it back to happy state.
+* Happy: Running though the forest chasing pray. 
+* New: Done with manufacturing, ready to be delivered.
+* Floating in the birth canal: it isn't ready yet. This is a mouthful, find something shorter.  No eating 1/2 baked omelettes. 
+
+ 

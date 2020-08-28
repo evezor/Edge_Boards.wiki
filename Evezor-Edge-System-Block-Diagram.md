@@ -1,0 +1,1 @@
+![](https://github.com/evezor/Edge_Boards/blob/master/Documentation/images/EvezorEdgeBlockDiagram-v1.0.png?raw=true)

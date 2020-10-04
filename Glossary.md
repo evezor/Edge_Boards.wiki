@@ -53,6 +53,13 @@ Bridge: the non CANbus part of the Zorg that provides an inventory of edges and 
 
 New:
 
+Operators that Andrew wants:
+Alarm clock 
+Generic variable storage
+Arithmetic Operators
+Comparison Operators
+Boolean Operators
+
 Public Access List: # can.setfilter(1, CANLIST16, 1, (384+thisID, 255, 383, 511)) #This CMD channel and Public Access List
 
 more new:

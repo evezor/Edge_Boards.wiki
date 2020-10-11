@@ -6,6 +6,4 @@ git
 * carls poc
 * kicad files
 
-
-
-
+Ron wants mqtt - let's do it 'now'.

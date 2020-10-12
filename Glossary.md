@@ -53,12 +53,16 @@ Bridge: the non CANbus part of the Zorg that provides an inventory of edges and 
 
 New:
 
-Operators that Andrew wants:
-Alarm clock 
-Generic variable storage
-Arithmetic Operators
-Comparison Operators
-Boolean Operators
+**Introduced 10-7-20**
+
+Operators: Computational functions that can be created in the IDE and run on edge devices
+* Generic variable storage
+* Arithmetic Operators:  +,-,/,*,%
+* Comparison Operators:  ==, >, <, etc.
+* Boolean Operators: !, &&, || 
+* Timer: (the functions formerly known as microwave or alarm clock)
+* Punch_card: A timestamp so we can say how long it has been since that function was called
+
 
 Public Access List: # can.setfilter(1, CANLIST16, 1, (384+thisID, 255, 383, 511)) #This CMD channel and Public Access List
 

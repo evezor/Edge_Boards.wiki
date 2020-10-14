@@ -8,6 +8,12 @@ git
 
 Ron wants mqtt - let's do it 'now'.
 
+Ron also talked about a bunch of panels showing what doors are being opened.  "so that people know when someone is coming or going."
+  I'm not sure this is a good idea, but lets talk about what we can offer.  it is a bunch of timers and LEDs, and some sort of input, either mqtt or door switches. 
+
+
+
+
 Continue name Ideas discussion.
 
 Order boards from Oshpark

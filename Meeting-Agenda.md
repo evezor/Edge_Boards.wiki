@@ -1,3 +1,12 @@
+
+### 11-18:
+
+How to pass floating point #s?
+
+
+***
+
+### 11-11
 Labeling inputs for default functionality.
 * how do they work, can you remove default functionality
 

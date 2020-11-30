@@ -1,15 +1,26 @@
+### 12-2:
+**Zorg**
+1. Status lights
+    * wifi connected
+    * ?? unknown
+    * neopixel for something?
+2. SD Card: who gets it? I'm running under the assumption that the esp32 will get the card.
+3. Extra buttons? For now I've placed 2 buttons and want to know what functionality we would want from these and that info will lead to what chip these buttons will be connected 
+
+
+***
 
 ### 11-18:
 
 How to pass floating point #s?
-
+* Carl's answer was to send these like ranges.
 
 ***
 
 ### 11-11
 Labeling inputs for default functionality.
 * how do they work, can you remove default functionality
-
+* Joe's answer was to hide the nodes when they're in default and to expose when checkbox is unchecked for specific usage.
 
 hosting binary files:
 * mp

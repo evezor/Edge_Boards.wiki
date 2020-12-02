@@ -9,6 +9,9 @@
 4. What language for Zorg? C++ or upython?
 5. James get spi between stm32 and esp32
 
+
+**Servo Control:** I want to go with us delays and not do degrees or anything stupid like that. For one you get a finer resolution and us and degree/ radian.  If someone wants to speak in that range I think there could be some kind of modifier functions that can assist.
+Additionally all this dictates that there is an undefined range for this and how do we want to go about setting *default values* or how do we want to allow for ranges outside of *safe* for all cases as this default is intentionally restrictive.  
 ***
 
 ### 11-18:

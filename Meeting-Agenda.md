@@ -6,7 +6,8 @@
     * neopixel for something?
 2. SD Card: who gets it? I'm running under the assumption that the esp32 will get the card.
 3. Extra buttons? For now I've placed 2 buttons and want to know what functionality we would want from these and that info will lead to what chip these buttons will be connected 
-
+4. What language for Zorg? C++ or upython?
+5. James get spi between stm32 and esp32
 
 ***
 

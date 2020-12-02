@@ -14,6 +14,7 @@
 Additionally all this dictates that there is an undefined range for this and how do we want to go about setting *default values* or how do we want to allow for ranges outside of *safe* for all cases as this default is intentionally restrictive.  
 ***
 
+**@Carl:** If I want to write you some notes about hardware quirks, where should I put them where you will read it? For instance the Servo Contoller or the encoder, if you try to read/write to them too fast they'll die.. I need to tell you this stuff somehow.
 ### 11-18:
 
 How to pass floating point #s?
